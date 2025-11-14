@@ -1,0 +1,173 @@
+
+==================================================
+### RAPPORT DE SYNTHÈSE DES STRUCTURES PAR GROUPES D'ANNÉES ###
+==================================================
+
+--- Fichiers 'caract' ---
+
+✅ Années 2012 à 2018
+  Encodage : ISO-8859-1
+  Séparateur : ','
+  Nombre de colonnes : 16
+  Colonnes : Num_Acc, an, mois, jour, hrmn, lum, agg, int, atm, col, com, adr, gps, lat, long, dep
+
+✅ Années 2019 à 2021
+  Encodage : utf-8
+  Séparateur : ';'
+  Nombre de colonnes : 15
+  Colonnes : Num_Acc, jour, mois, an, hrmn, lum, dep, com, agg, int, atm, col, adr, lat, long
+
+✅ Années 2022
+  Encodage : utf-8
+  Séparateur : ';'
+  Nombre de colonnes : 15
+  Colonnes : Accident_Id, jour, mois, an, hrmn, lum, dep, com, agg, int, atm, col, adr, lat, long
+
+--- Fichiers 'usagers' ---
+
+✅ Années 2012 à 2018
+  Encodage : utf-8
+  Séparateur : ','
+  Nombre de colonnes : 12
+  Colonnes : Num_Acc, place, catu, grav, sexe, trajet, secu, locp, actp, etatp, an_nais, num_veh
+
+✅ Années 2019 à 2020
+  Encodage : utf-8
+  Séparateur : ';'
+  Nombre de colonnes : 15
+  Colonnes : Num_Acc, id_vehicule, num_veh, place, catu, grav, sexe, an_nais, trajet, secu1, secu2, secu3, locp, actp, etatp
+
+✅ Années 2021 à 2022
+  Encodage : utf-8
+  Séparateur : ';'
+  Nombre de colonnes : 16
+  Colonnes : Num_Acc, id_usager, id_vehicule, num_veh, place, catu, grav, sexe, an_nais, trajet, secu1, secu2, secu3, locp, actp, etatp
+
+--- Fichiers 'lieux' ---
+
+✅ Années 2012 à 2018
+  Encodage : utf-8
+  Séparateur : ','
+  Nombre de colonnes : 18
+  Colonnes : Num_Acc, catr, voie, v1, v2, circ, nbv, pr, pr1, vosp, prof, plan, lartpc, larrout, surf, infra, situ, env1
+
+✅ Années 2019 à 2022
+  Encodage : utf-8
+  Séparateur : ';'
+  Nombre de colonnes : 18
+  Colonnes : Num_Acc, catr, voie, v1, v2, circ, nbv, vosp, prof, pr, pr1, plan, lartpc, larrout, surf, infra, situ, vma
+
+--- Fichiers 'vehicules' ---
+
+✅ Années 2012 à 2018
+  Encodage : utf-8
+  Séparateur : ','
+  Nombre de colonnes : 9
+  Colonnes : Num_Acc, senc, catv, occutc, obs, obsm, choc, manv, num_veh
+
+✅ Années 2019 à 2022
+  Encodage : utf-8
+  Séparateur : ';'
+  Nombre de colonnes : 11
+  Colonnes : Num_Acc, id_vehicule, num_veh, senc, catv, obs, obsm, choc, manv, motor, occutc
+
+==================================================
+### COMPARAISON DÉTAILLÉE DES COLONNES PAR ANNÉE ###
+==================================================
+
+--- Fichiers 'caract' ---
+
+✅ Entre 2012 et 2013 : Aucune différence.
+
+✅ Entre 2013 et 2014 : Aucune différence.
+
+✅ Entre 2014 et 2015 : Aucune différence.
+
+✅ Entre 2015 et 2016 : Aucune différence.
+
+✅ Entre 2016 et 2017 : Aucune différence.
+
+✅ Entre 2017 et 2018 : Aucune différence.
+
+⚠️ Entre 2018 et 2019 :
+  ➖ Colonnes supprimées : ['gps']
+
+✅ Entre 2019 et 2020 : Aucune différence.
+
+✅ Entre 2020 et 2021 : Aucune différence.
+
+⚠️ Entre 2021 et 2022 :
+  ➕ Colonnes ajoutées : ['Accident_Id']
+  ➖ Colonnes supprimées : ['Num_Acc']
+
+--- Fichiers 'usagers' ---
+
+✅ Entre 2012 et 2013 : Aucune différence.
+
+✅ Entre 2013 et 2014 : Aucune différence.
+
+✅ Entre 2014 et 2015 : Aucune différence.
+
+✅ Entre 2015 et 2016 : Aucune différence.
+
+✅ Entre 2016 et 2017 : Aucune différence.
+
+✅ Entre 2017 et 2018 : Aucune différence.
+
+⚠️ Entre 2018 et 2019 :
+  ➕ Colonnes ajoutées : ['id_vehicule', 'secu1', 'secu2', 'secu3']
+  ➖ Colonnes supprimées : ['secu']
+
+✅ Entre 2019 et 2020 : Aucune différence.
+
+⚠️ Entre 2020 et 2021 :
+  ➕ Colonnes ajoutées : ['id_usager']
+
+✅ Entre 2021 et 2022 : Aucune différence.
+
+--- Fichiers 'lieux' ---
+
+✅ Entre 2012 et 2013 : Aucune différence.
+
+✅ Entre 2013 et 2014 : Aucune différence.
+
+✅ Entre 2014 et 2015 : Aucune différence.
+
+✅ Entre 2015 et 2016 : Aucune différence.
+
+✅ Entre 2016 et 2017 : Aucune différence.
+
+✅ Entre 2017 et 2018 : Aucune différence.
+
+⚠️ Entre 2018 et 2019 :
+  ➕ Colonnes ajoutées : ['vma']
+  ➖ Colonnes supprimées : ['env1']
+
+✅ Entre 2019 et 2020 : Aucune différence.
+
+✅ Entre 2020 et 2021 : Aucune différence.
+
+✅ Entre 2021 et 2022 : Aucune différence.
+
+--- Fichiers 'vehicules' ---
+
+✅ Entre 2012 et 2013 : Aucune différence.
+
+✅ Entre 2013 et 2014 : Aucune différence.
+
+✅ Entre 2014 et 2015 : Aucune différence.
+
+✅ Entre 2015 et 2016 : Aucune différence.
+
+✅ Entre 2016 et 2017 : Aucune différence.
+
+✅ Entre 2017 et 2018 : Aucune différence.
+
+⚠️ Entre 2018 et 2019 :
+  ➕ Colonnes ajoutées : ['id_vehicule', 'motor']
+
+✅ Entre 2019 et 2020 : Aucune différence.
+
+✅ Entre 2020 et 2021 : Aucune différence.
+
+✅ Entre 2021 et 2022 : Aucune différence.

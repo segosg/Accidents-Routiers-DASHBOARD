@@ -362,7 +362,7 @@ st.markdown(
 **Objectif :** fournir une synthèse rapide de la situation nationale sur la période sélectionnée.
 
 Principaux éléments :
-- tuiles de **KPI globaux** : nombre d’accidents, nombre de décès, nombre d’hospitalisations,
+- cartes de **KPI globaux** : nombre d’accidents, nombre de décès, nombre d’hospitalisations,
   taux de mortalité, indice de gravité ;
 - pour chaque KPI : affichage de la **variation N-1** ou de la **VAM** si toutes les années sont sélectionnées ;
 - histogramme **Top 5 départements** les plus accidentogènes, avec une flèche de tendance

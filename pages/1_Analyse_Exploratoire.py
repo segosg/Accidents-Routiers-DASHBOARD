@@ -157,7 +157,7 @@ def run_analysis_and_capture_output(data_raw_path, file_prefixes, annees_attendu
 # --- 4. CONTENU DE LA PAGE STREAMLIT : ETAPE 1 / EDA ---
 
 st.title("Étape 1 – Exploration des données brutes")
-st.subheader("De l’open data au modèle analytique")
+st.subheader("Découverte et compréhension de la donnée")
 st.markdown("---")
 
 # Paramètres de ton script d’analyse

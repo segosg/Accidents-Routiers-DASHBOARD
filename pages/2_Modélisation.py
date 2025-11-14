@@ -107,7 +107,7 @@ st.markdown(
       sont elles-mêmes rattachées à l’accident (`Accident_Id`)
     - chaque table contient des **codes métiers** nécessitant des dimensions complémentaires
 
-    → Le modèle se structure naturellement en **flocon (Snowflake Schema)**.
+    → Le modèle se structure naturellement en **flocon**.
 
     **Structure retenue :**
     - `F_Accident` = table centrale (faits)  

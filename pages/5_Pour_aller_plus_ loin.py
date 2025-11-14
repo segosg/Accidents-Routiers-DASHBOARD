@@ -40,7 +40,7 @@ peuvent renforcer sa profondeur analytique et son niveau de maturité data.
 
 ### a. Enrichir les KPI et analyses
 - Intégration de nouveaux indicateurs (taux d’incidence, exposition par population, taux d’usagers impliqués).  
-- Analyse de la concentration des accidents (indice de Herfindahl, clustering géographique).  
+- Analyse de la concentration des accidents (clustering géographique).  
 - Développement d’indicateurs territoriaux normalisés (accidents / habitants, accidents / km de route, etc.).
 
 ### b. Rapprocher les usagers accidentés de la population réelle
@@ -65,11 +65,6 @@ peuvent renforcer sa profondeur analytique et son niveau de maturité data.
 - Données météo historiques (Météo France / API publiques).  
 - Trafic routier, vitesses relevées, périodes de travaux, données radars.  
 - Signalements Waze / OpenStreetMap pour enrichir le contexte territorial.
-
-### f. Amélioration des pages du rapport
-- Ajouter une page “Focus département” ou “Focus ville”.  
-- Intégrer des scénarios simulés (What-if) : impact d’une baisse de vitesse, saisonnalité, etc.  
-- Créer des visuels narratifs pour faciliter la prise de décision.
 
 Ces évolutions permettraient de transformer ce rapport en un véritable outil
 d’aide à la décision stratégique pour la sécurité routière.

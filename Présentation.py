@@ -84,7 +84,7 @@ st.markdown(
        - **Chargement** dans une base SQL (schéma en étoile)
 
     4. **Étape 4 – Dashboard & Soutenance**  
-       - Création d’un **Dashboard Power BI / autre outil BI**  
+       - Création d’un **Dashboard Power BI**  
        - Production d’une **soutenance** et d’un **rapport écrit** (cette application Streamlit)
     """
 )
@@ -101,15 +101,15 @@ st.markdown(
 
     - **Gravité et profils d’usagers :**  
       Quelles sont les catégories d’usagers les plus touchées (piétons, conducteurs, 2RM, PL, etc.) ?  
-      Quelle est la répartition des **niveaux de gravité** (`grav`) ?
+      Quelle est la répartition des **niveaux de gravité** ?
 
     - **Localisation et environnement :**  
       Quelles zones (départements, types de routes) sont les plus accidentogènes ?  
-      Quel est l’impact de la **météo** (`atm`) et de la **luminosité** (`lum`) ?
+      Quel est l’impact de la **météo** et de la **luminosité** ?
 
     - **Véhicules & comportements :**  
-      Quels types de véhicules (`catv`) sont les plus impliqués ?  
-      Y a-t-il des signaux sur les **manœuvres** (`manv`) ou les **équipements de sécurité** (`secu1/2/3`) ?
+      Quels types de véhicules sont les plus impliqués ?  
+      Y a-t-il des signaux sur les **manœuvres** ou les **équipements de sécurité** ?
     """
 )
 
